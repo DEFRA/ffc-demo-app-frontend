@@ -23,7 +23,7 @@ describe('#errors', () => {
     })
 
     expect(result).toEqual(
-      expect.stringContaining('Page not found | cdp-node-frontend-template')
+      expect.stringContaining('Page not found | ffc-demo-app-frontend')
     )
     expect(statusCode).toBe(statusCodes.notFound)
   })
